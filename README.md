@@ -2,7 +2,7 @@
 
 ## 📋 Sobre Este Projeto
 
-Notebook completo de **Machine Learning** para prever sucesso de bilheteria de filmes, desenvolvido como resposta ao **Desafio #3** da **OAT 1 - FilmeFlix (Machine Learning)**.
+Notebook completo de **Machine Learning** feito por Jhon Luiz Sousa Santos,Igor Dos Santos Vieira,Rayan Santos Silva ,Clara Gabryellen Paixão e Samuel Santos Cesar para prever sucesso de bilheteria de filmes, desenvolvido como resposta ao **Desafio #3** da **OAT 1 - FilmeFlix (Machine Learning)**.
 
 **Objetivo:** Construir um modelo que preveja se um filme será um **Blockbuster** ou um **Flop**, baseado em variáveis como orçamento, gênero, mês de lançamento, nota da crítica e presença de estrela famosa.
 
